@@ -1,0 +1,137 @@
+.movie-details-container {
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.movie-details-main-card-container {
+  display: flex;
+  flex-direction: column;
+  background-color: aliceblue;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  width: 80%;
+}
+
+.movie-details-card-container {
+  max-width: 80vw;
+
+  /* box-shadow: 0 0 10px rgba(0, 0, 0, 0.3); */
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 25px 25px;
+  border-radius: 10px;
+  background-color: aliceblue;
+}
+
+.movie-details-card-container h1 {
+  font-weight: 500;
+}
+
+.movie-details-poster {
+  height: 50%;
+  max-width: 40%;
+  border-radius: 7px;
+  object-fit: cover;
+}
+
+@media screen and (max-width: 768px) {
+  .movie-details-poster {
+    height: 30%;
+    max-width: 30%;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 768px) {
+  .movie-details-card-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 50%;
+    /* border: 2px solid red; */
+  }
+  .movie-details-poster {
+    min-width: 80%;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .movie-details-card-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 50%;
+    /* border: 2px solid red; */
+  }
+  .movie-details-poster {
+    min-width: 80%;
+  }
+}
+
+.movie-text-details-container {
+}
+
+.cast-details-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  /* border: 2px solid red; */
+  max-width: 100%;
+  gap: 2rem;
+  padding: 25px 25px;
+}
+
+.cast-contaniner {
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  border-radius: 7px;
+}
+
+.cast-text-details {
+  padding: 5px 10px;
+  line-height: 1.5;
+}
+
+.cast-text-details h3 {
+  margin-top: 0px;
+  margin-bottom: 0px;
+  font-weight: 500;
+  font-size: 15px;
+}
+
+.cast-text-details p {
+  margin-top: 0px;
+  margin-bottom: 0px;
+  font-size: 12px;
+}
+
+.cast-image {
+  border-radius: 7px;
+}
+
+.home-naviagate-btn-container {
+  padding: 25px 25px;
+}
+
+.home-naviagate-btn-container button {
+  background-color: blueviolet;
+  color: white;
+  border-radius: 5px;
+  padding: 5px 10px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  transition: transform 0.4s ease;
+}
+
+.home-naviagate-btn-container button:hover {
+  transform: scale(1.05);
+}

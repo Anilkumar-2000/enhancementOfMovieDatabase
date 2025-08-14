@@ -1,0 +1,121 @@
+.nav-bar-container {
+  background-color: #e64529;
+  padding: 0px 25px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-logo-cont {
+  background-color: rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 10px 10px;
+  border-radius: 10px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: aliceblue;
+}
+
+@media screen and (max-width: 768px) {
+  .nav-bar-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
+
+.header-logo-cont h2 {
+  background-color: rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  margin-top: 0px;
+  margin-bottom: 0px;
+  padding: 10px 10px;
+  width: 130px;
+  border-radius: 9px;
+  color: aliceblue;
+}
+
+.navigation-tabs {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.link-element {
+  text-decoration: none;
+}
+
+.navigation-tabs h3 {
+  cursor: pointer;
+  font-weight: 600;
+  /* color: white; */
+}
+
+.active-tab {
+  color: green;
+  text-decoration: none;
+}
+
+.navigation-tabs h3:hover {
+  color: white;
+}
+
+.search-input-and-button-cont {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 400px;
+  /* border: 2px solid red; */
+}
+
+@media screen and (max-width: 768px) {
+  .search-input-and-button-cont {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
+
+.search-input {
+  height: 35px;
+  width: 70%;
+  background-color: transparent;
+  color: white;
+  border-radius: 7px;
+  padding: 5px 20px;
+  border: 2px solid aliceblue;
+  outline: none;
+  font-style: italic;
+}
+
+@media screen and (max-width: 768px) {
+  .search-input {
+    width: 100%;
+  }
+}
+
+.search-button {
+  background-color: aliceblue;
+  color: #e64529;
+  height: 35px;
+  padding: 5px 25px;
+  font-style: italic;
+  border-radius: 7px;
+  outline: none;
+  border: none;
+}
+
+.search-button:hover {
+  background-color: transparent;
+  color: aliceblue;
+  border: 2px solid aliceblue;
+}

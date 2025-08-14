@@ -1,0 +1,51 @@
+.popular-movie-container {
+  background-color: rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 20px;
+}
+
+.popular-movies-title {
+  padding: 5px 60px;
+  font-weight: 600;
+  color: orangered;
+  font-size:;
+}
+
+.horizontal-line {
+  width: 86vw;
+  color: orangered;
+  border: 1px solid orangered;
+}
+
+.loader-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.movie-unorder-list-container {
+  padding-left: 0px;
+  margin-left: 0px;
+  list-style-type: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+
+@media screen and (max-width: 768px) {
+  .movie-unorder-list-container {
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+@media screen and (max-width: 578px) {
+  .movie-unorder-list-container {
+    display: flex;
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,73 @@
+.movie-card {
+  list-style-type: none;
+  transition:
+    all 0.4s ease,
+    box-shadow 0.4s ease;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.movie-card:hover {
+  border: 7px solid orangered;
+  cursor: pointer;
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+  border-radius: 7px;
+  /* padding: 2px 5px; */
+}
+
+.movie-title {
+  width: 180px;
+  /* border: 1px solid red; */
+  line-height: 1.5;
+  margin-top: 0px;
+  font-size: 20px;
+  font-family: 'Bebas Neue', cursive;
+  margin-bottom: 0px;
+}
+
+.movie-poster {
+  height: 50vh;
+  max-width: 50vw;
+}
+
+.view-details-btn {
+  margin-bottom: 5px;
+  transition: all 0.4s ease;
+}
+
+.view-details-btn:hover {
+  background-color: #27f5d3;
+  color: white;
+  transform: scaleY(1.05px);
+}
+
+@media (min-width: 576px) and (max-width: 768px) {
+  .movie-poster {
+    height: 50vh;
+    width: 80vh;
+  }
+
+  .movie-poster:hover {
+    border: 7px solid orangered;
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .movie-poster {
+    height: 50vh;
+    width: 80vw;
+  }
+
+  .movie-poster:hover {
+    border: 7px solid orangered;
+    cursor: pointer;
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+  }
+}
